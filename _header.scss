@@ -1,0 +1,44 @@
+.top {
+  background-color: $color-bg-top;
+  padding-top: 30px;
+  padding-bottom: 120px;
+
+  .nav-wrapper {
+    margin-bottom: 80px;
+  }
+
+  .nav {
+    display: flex;
+    gap: 48px;
+
+    a {
+      text-transform: uppercase;
+      color: $color-text-main;
+      text-decoration: none;
+    }
+  }
+
+  .hero {
+    .hero-inner {
+      display: flex;
+    }
+
+    .hero-left {
+      max-width: 540px;
+    }
+
+    .hero-title {
+      font-size: $hero-title-size;
+      margin-bottom: 30px;
+    }
+
+    .hero-text {
+      color: $color-text-muted;
+      margin-bottom: 40px;
+    }
+
+    .hero-btn {
+      @include btn-primary;
+    }
+  }
+}

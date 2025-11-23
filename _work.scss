@@ -1,0 +1,26 @@
+.work {
+  @include section($color-bg-top, $section-padding-y, $section-padding-bottom-work);
+  text-align: center;
+
+  .work-inner {
+    
+  }
+
+  .work-title {
+    
+  }
+
+  .work-text {
+    max-width: 540px;
+    margin: 0 auto 50px;
+    color: $color-text-muted;
+  }
+
+  .video-block {
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+    }
+  }
+}

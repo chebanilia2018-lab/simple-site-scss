@@ -1,0 +1,43 @@
+
+@mixin container {
+  max-width: $container-width;
+  margin: 0 auto;
+  padding: 0 $container-padding-x;
+}
+
+@mixin section($bg-color, $padding-top: $section-padding-y, $padding-bottom: $section-padding-y) {
+  background-color: $bg-color;
+  padding: $padding-top 0 $padding-bottom;
+}
+
+
+@mixin flex-center($gap: 0) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
+
+
+@mixin flex-between-center($gap: 0) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: $gap;
+}
+
+
+@mixin btn-primary {
+  display: inline-block;
+  padding: 15px 40px;
+  background-color: $color-primary;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+
+@mixin respond($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}

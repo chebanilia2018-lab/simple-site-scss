@@ -1,0 +1,21 @@
+.footer {
+  .footer-bg {
+    background-color: $color-footer-bg;
+    color: #ffffff;
+    padding: 40px 0;
+  }
+
+  .footer-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .footer-name {
+    font-weight: 700;
+  }
+
+  .footer-copy {
+    font-size: 14px;
+  }
+}

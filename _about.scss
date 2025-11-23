@@ -1,0 +1,19 @@
+.about {
+  @include section($color-bg-about);
+  text-align: center;
+
+  .about-inner {
+   
+  }
+
+  .about-title {
+    font-size: $about-title-size;
+    margin-bottom: 40px;
+  }
+
+  .about-text {
+    max-width: 540px;
+    margin: 0 auto;
+    color: $color-text-muted;
+  }
+}
